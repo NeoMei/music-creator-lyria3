@@ -1,0 +1,4 @@
+__pycache__/
+*.pyc
+/tmp/
+last_prompt.txt
